@@ -1,2 +1,4 @@
 Class Participants:
-Rebecca emoji here!
+* Rebecca emoji here!
+* student 2
+* student 3
