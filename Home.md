@@ -1,4 +1,4 @@
 Class Participants:
-* Rebecca emoji here!
+* Rebecca 🌲
 * student 2
 * student 3
