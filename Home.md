@@ -1,4 +1,5 @@
 Class Participants:
 * Rebecca 🌲
 * Landon 
-* student 3
+*Kimberly
+* student 4
