@@ -3,3 +3,4 @@ Class Participants:
 * Landon 
 * Kimberly
 * Sophie 🎆
+* Kyle
