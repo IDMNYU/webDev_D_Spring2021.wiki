@@ -4,3 +4,4 @@ Class Participants:
 * Kimberly
 * Sophie 🎆
 * Kyle ☁️ 
+* Jeongin
