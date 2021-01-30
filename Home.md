@@ -5,3 +5,4 @@ Class Participants:
 * Sophie 🎆
 * Kyle ☁️ 
 * Jeongin
+* Erin 🍟
