@@ -6,3 +6,4 @@ Class Participants:
 * Kyle ☁️ 
 * Jeongin
 * Erin 🍟
+* Victor
