@@ -8,3 +8,4 @@ Class Participants:
 * Erin 🍟
 * Victor
 * Manav ß
+* Jason
