@@ -7,3 +7,4 @@ Class Participants:
 * Jeongin
 * Erin 🍟
 * Victor
+* Manav ß
