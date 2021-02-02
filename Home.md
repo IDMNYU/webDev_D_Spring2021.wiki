@@ -12,3 +12,4 @@ Class Participants:
 * Mitchell ツ
 * Charlie 🧿
 * Riley 🤠
+* Joshua 🤓
