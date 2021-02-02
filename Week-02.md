@@ -9,7 +9,7 @@
 2. Post the raw HTML + the Web page in the browser anywhere on the web + post a link below:
 
 ##### Ways of Seeing Sites:
-* Rebecca - [my html](https://twitter.com/rebeccaleopold/status/1356704275129376770/photo/1) and [the impossibility of death in the mind of someone living](https://twitter.com/rebeccaleopold/status/1356704275129376770/photo/2)
+* Rebecca - [my html](https://twitter.com/rebeccaleopold/status/1356714906289111046/photo/1) and [the impossibility of death in the mind of someone living](https://twitter.com/rebeccaleopold/status/1356714906289111046/photo/2)
 
 #### Class 03 - Thursday February 4
 * Discuss_ Ways of Seeing Sites_
