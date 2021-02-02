@@ -14,3 +14,4 @@ Class Participants:
 * Riley 🤠
 * Joshua 🤓
 * Benjamin 😤
+* Frank 🌌
