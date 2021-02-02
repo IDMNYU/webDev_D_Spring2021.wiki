@@ -12,4 +12,6 @@
 
 ##### Assignment 
 #### Class 03 - Thursday February 4
-
+* Discuss_ Ways of Seeing Sites_
+* < HTML >
+* Installing Git
