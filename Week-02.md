@@ -3,6 +3,7 @@
 * Intro to Unix + the Command Line 
   * In Class Exercise: Learning Unix - Clean the Fridge
 * Intro to < HTML > - txt + image
+* [Todays Resources](https://github.com/IDMNYU/webDev_D_Spring2021/tree/main/week02)
 
 ##### Assignment for Thursday:
 1. Craft a response to the Berger “text.” This shouldn’t be a “written” response. With the bit of HTML you now know - using image, text (or sound or video) and hyperlinks to  create a “poster” for your interpretation of Ways of Seeing. If you’ve done any web programming before - show us what you know. And most importantly: be creative!
