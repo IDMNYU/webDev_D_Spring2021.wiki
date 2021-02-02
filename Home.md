@@ -10,3 +10,4 @@ Class Participants:
 * Manav ß
 * Jason
 * Mitchell ツ
+* Charlie 🧿
