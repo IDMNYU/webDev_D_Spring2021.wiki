@@ -8,9 +8,8 @@
 1. Craft a response to the Berger “text.” This shouldn’t be a “written” response. With the bit of HTML you now know - using image, text (or sound or video) and hyperlinks to  create a “poster” for your interpretation of Ways of Seeing. If you’ve done any web programming before - show us what you know. And most importantly: be creative!
 2. Post the raw HTML + the Web page in the browser anywhere on the web + post a link below:
 
-##### Student Work:
+##### Ways of Seeing Sites:
 
-##### Assignment 
 #### Class 03 - Thursday February 4
 * Discuss_ Ways of Seeing Sites_
 * < HTML >
