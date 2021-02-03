@@ -11,6 +11,7 @@
 
 ##### Ways of Seeing Sites:
 * Rebecca - [my html](https://twitter.com/rebeccaleopold/status/1356714906289111046/photo/1) and [the impossibility of death in the mind of someone living](https://twitter.com/rebeccaleopold/status/1356714906289111046/photo/2)
+* Sophie - [Not a Pipe website](https://docs.google.com/document/d/1LS4J1yhknVPV_AvPH5tsDJ1uToA7Xxf9aCcW18Bh_70/edit?usp=sharing)
 
 #### Class 03 - Thursday February 4
 * Discuss_ Ways of Seeing Sites_
