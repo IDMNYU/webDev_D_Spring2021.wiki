@@ -17,6 +17,6 @@
 * Erin Pak - [Everything around an image is part of its meaning](https://docs.google.com/document/d/1Z2Dddlu2gumc2WfF7wNrDOUzy9LqEUY1qIEUKy6kfQQ/edit?usp=sharing)
 
 #### Class 03 - Thursday February 4
-* Discuss_ Ways of Seeing Sites_
+* Discuss _ Ways of Seeing Sites_
 * < HTML >
 * Installing Git
