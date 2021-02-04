@@ -1,5 +1,5 @@
 Class Participants:
-* Rebecca 🌲  - [my great class site](https://rebleo.github.io/nyu/2021/week01/)
+* Rebecca 🌲  - [my great class site](https://rebleo.github.io/nyu/2021)
 * Landon 
 * Kimberly
 * Sophie 🎆
