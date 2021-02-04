@@ -16,6 +16,7 @@
 * Jeongin - [HTML](https://docs.google.com/document/d/1XvqS8FQyI8DXjPSuhO5rtnEP4XvzqmlIPClTTHSuDQ0/edit)
 * Erin Pak - [Everything around an image is part of its meaning](https://docs.google.com/document/d/1Z2Dddlu2gumc2WfF7wNrDOUzy9LqEUY1qIEUKy6kfQQ/edit?usp=sharing)
 * Ruby - [html](https://docs.google.com/document/d/1naHHAj8shHBYmMhCZowH_8wB8M6TnPtOztB2GwpWSds/edit?usp=sharing)
+*Joshua Young - [LINK] (https://docs.google.com/document/d/1zcorTfXlz12nFfwxETUG3mwb6AkG0Yo77UwrX3C8Kkc/edit?usp=sharing)
 
 #### Class 03 - Thursday February 4
 * Discuss _ Ways of Seeing Sites_
