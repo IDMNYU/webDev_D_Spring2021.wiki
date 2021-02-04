@@ -19,6 +19,7 @@
 * Joshua Young - [LINK](https://docs.google.com/document/d/1zcorTfXlz12nFfwxETUG3mwb6AkG0Yo77UwrX3C8Kkc/edit?usp=sharing)
 * Mitchell Goroway -[HTML](https://github.com/mlg583/bergerposter/blob/main/index.html) [SITE](https://mlg583.github.io/bergerposter/)
 * Victor - [code](https://docs.google.com/document/d/1gfzNgmZAd8WqinEbT-QbsEbzSAWdQIViRpgeXEXfQ-s/edit?usp=sharing)
+* Manav - [Code](https://docs.google.com/document/d/1P9HYxivR_k5ueECo1OL4JShJyCWVaq0_uMLdcKVguMQ/edit?usp=sharing) [Site](https://manavzp.github.io/berger/assignmentone.html)
 #### Class 03 - Thursday February 4
 * Discuss _ Ways of Seeing Sites_
 * In class exercise: Installing Git + Generating an SSH Key
