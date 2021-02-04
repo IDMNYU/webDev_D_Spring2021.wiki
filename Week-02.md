@@ -20,7 +20,7 @@
 * Mitchell Goroway -[HTML](https://github.com/mlg583/bergerposter/blob/main/index.html) [SITE](https://mlg583.github.io/bergerposter/)
 * Victor - [code](https://docs.google.com/document/d/1gfzNgmZAd8WqinEbT-QbsEbzSAWdQIViRpgeXEXfQ-s/edit?usp=sharing)
 * Manav - [Code](https://docs.google.com/document/d/1P9HYxivR_k5ueECo1OL4JShJyCWVaq0_uMLdcKVguMQ/edit?usp=sharing) [Site](https://manavzp.github.io/berger/assignmentone.html)
-* Kimberly - [HTML Site] (https://docs.google.com/document/d/1ohxBOPh5RmFAyaD-wcJ7m02-U6r1MT4YbrJCAWZwJFs/edit)
+* Kimberly - [HTML Site](https://docs.google.com/document/d/1ohxBOPh5RmFAyaD-wcJ7m02-U6r1MT4YbrJCAWZwJFs/edit)
 #### Class 03 - Thursday February 4
 * Discuss _ Ways of Seeing Sites_
 * In class exercise: Installing Git + Generating an SSH Key
