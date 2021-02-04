@@ -21,3 +21,4 @@
 * In class exercise: Installing Git + Generating an SSH Key
 * < HTML >
 
+##### Assignment for Tuesday:
