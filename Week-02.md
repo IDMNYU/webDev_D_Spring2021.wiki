@@ -18,5 +18,6 @@
 
 #### Class 03 - Thursday February 4
 * Discuss _ Ways of Seeing Sites_
+* In class exercise: Installing Git + Generating an SSH Key
 * < HTML >
-* Installing Git
+
