@@ -1,5 +1,5 @@
 Class Participants:
-* Rebecca 🌲
+* Rebecca 🌲  - [my great class site](https://github.com/IDMNYU/webDev_D_Spring2021/wiki)
 * Landon 
 * Kimberly
 * Sophie 🎆
