@@ -18,7 +18,7 @@
 * Ruby - [html](https://docs.google.com/document/d/1naHHAj8shHBYmMhCZowH_8wB8M6TnPtOztB2GwpWSds/edit?usp=sharing)
 * Joshua Young - [LINK](https://docs.google.com/document/d/1zcorTfXlz12nFfwxETUG3mwb6AkG0Yo77UwrX3C8Kkc/edit?usp=sharing)
 * Mitchell Goroway -[HTML](https://github.com/mlg583/bergerposter/blob/main/index.html) [SITE](https://mlg583.github.io/bergerposter/)
-* Victor - [html] (https://docs.google.com/document/d/1gfzNgmZAd8WqinEbT-QbsEbzSAWdQIViRpgeXEXfQ-s/edit?usp=sharing)
+* Victor - [html](https://docs.google.com/document/d/1gfzNgmZAd8WqinEbT-QbsEbzSAWdQIViRpgeXEXfQ-s/edit?usp=sharing)
 #### Class 03 - Thursday February 4
 * Discuss _ Ways of Seeing Sites_
 * In class exercise: Installing Git + Generating an SSH Key
