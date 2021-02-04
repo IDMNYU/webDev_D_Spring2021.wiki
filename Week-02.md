@@ -23,7 +23,7 @@
 * Kimberly - [HTML Site](https://docs.google.com/document/d/1ohxBOPh5RmFAyaD-wcJ7m02-U6r1MT4YbrJCAWZwJFs/edit)
 * Benjamin - [HTML](https://docs.google.com/document/d/1z9u6kNdW-TX1uPat3eHmBJrKRBcSM5LMVgJ7qpLh32U/edit?usp=sharing)
 * Jason - [HTML](https://docs.google.com/document/d/1pnrE1vy2R3Z6rBhe8g8PHt_CGcILW8iNYh39d4r0Z9k/edit?usp=sharing)
-* Riley - [HTML] (https://docs.google.com/document/d/17veFovvX0ZSsJUAU0D23VyaKIWFQOcRfhTEpU16WWnE/edit?usp=sharing)
+* Riley - [Link](https://docs.google.com/document/d/17veFovvX0ZSsJUAU0D23VyaKIWFQOcRfhTEpU16WWnE/edit?usp=sharing)
 #### Class 03 - Thursday February 4
 * Discuss _ Ways of Seeing Sites_
 * In class exercise: Installing Git + Generating an SSH Key
