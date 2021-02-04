@@ -15,3 +15,4 @@ Class Participants:
 * Joshua 🤓
 * Benjamin 😤
 * Frank 🌌
+* Sam 🌺
