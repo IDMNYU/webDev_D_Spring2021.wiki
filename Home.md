@@ -1,5 +1,5 @@
 Class Participants:
-* Rebecca 🌲  - [my great class site](https://github.com/IDMNYU/webDev_D_Spring2021/wiki)
+* Rebecca 🌲  - [my great class site](https://rebleo.github.io/nyu/2021/week01/)
 * Landon 
 * Kimberly
 * Sophie 🎆
