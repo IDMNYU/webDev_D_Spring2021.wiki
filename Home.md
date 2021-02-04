@@ -16,3 +16,4 @@ Class Participants:
 * Benjamin 😤
 * Frank 🌌
 * Sam ☀️
+* Adam
