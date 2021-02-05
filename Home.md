@@ -12,7 +12,7 @@ Class Participants:
 * Mitchell ツ
 * Charlie 🧿
 * Riley 🤠
-* Joshua 🤓
+* Joshua 🤓 - [Joshua's class site 💩💩](https://joshuapro.github.io/)
 * Benjamin 😤
 * Frank 🌌
 * Sam ☀️
