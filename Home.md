@@ -3,7 +3,7 @@ Class Participants:
 * Landon 
 * Kimberly
 * Sophie 🎆 - [Sophie's class site](https://sophie-xinyu-zhang.github.io/Class_Site/)
-* Kyle ☁️ 
+* Kyle ☁️ - [Kyle's class site](https://kyllesu.github.io/)
 * Jeongin - [Jeongin's class site](https://jy3524.github.io/jy3524/)
 * Erin 🍟
 * Victor
