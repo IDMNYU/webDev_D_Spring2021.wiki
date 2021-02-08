@@ -10,7 +10,7 @@ Class Participants:
 * Manav ß
 * Jason
 * Mitchell ツ
-* Charlie 🧿 [class site] (https://leg-bone.github.io/leg-bone/)
+* Charlie 🧿 [class site](https://leg-bone.github.io/leg-bone/)
 * Riley 🤠
 * Joshua 🤓 - [Joshua's class site 💩💩](https://joshuapro.github.io/)
 * Benjamin 😤
