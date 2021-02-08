@@ -29,7 +29,7 @@
 #### Class 03 - Thursday February 4
 * Discuss _ Ways of Seeing Sites_
 * In class exercise: Installing Git + Generating an SSH Key
-* < HTML >
+
 
 ##### Assignment for Tuesday:
 0. [Video tutorial](https://drive.google.com/file/d/1oPSRqXcg894dpRBinv_qfr1GnCxNFOkw/view?usp=sharing) - You've installed Git, now what?
