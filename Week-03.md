@@ -4,8 +4,21 @@
   * Continue setting up class sites
 
 ##### Assignment for Thursday:
-1. Reading TBD
+1. Add styling to your class home page. Make it unique - your own!
  
 #### Class 06 - Thursday February 11
+* Look at class home pages
+* Intro to CSS
+
+###### This week's readings:   
+  * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
+  * [Long Live the Web](http://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berners Lee, 2010 
+#### Assignment for Tuesday:
+Work must be posted on this page by noon on Monday. Use our Discord server to ask one another for debugging help. 
+* Finish setting up your Github Pages repo. Publish it and post a link to the main page of [our wiki](https://github.com/IDMNYU/webDev_D_Spring2021/wiki).
+* Write 1-3 paragraphs reflecting on the above texts + use as content for your next HTML page. 
+* Create a new directory + give it a sensical name (week03 or the like) - remember this will become a part of your url. Inside create a new HTML document + create your response to the reading. 
+* Make sure to include at least two different images - one relative + one absolute. Use at least 6 different semantic HTML tags. Use some basic CSS to change color, make it nice / interesting to look at. Save your work locally.
+* Add your work to your class repo, push to Github + please post a link to your work by your name below before noon on Monday.
 
 ##### Student Work:
