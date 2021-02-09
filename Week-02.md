@@ -26,6 +26,7 @@
 * Riley - [Link](https://docs.google.com/document/d/17veFovvX0ZSsJUAU0D23VyaKIWFQOcRfhTEpU16WWnE/edit?usp=sharing)
 * Charlie - [Link](https://docs.google.com/document/d/1d2qee7qqnmvbYQDrgSMBbSdcERwKzsNJ99M2FMIG9v8/edit?usp=sharing)
 * Adam - [HTML](https://docs.google.com/document/d/10v8dvCnhHI7ZHG52PujYIWHZIia7lGioDZBXJV1ek1Q/edit)
+* Landon - [HTML Response](https://docs.google.com/document/d/1BMln8hSDaF68Hcuzampk4Ks2G-vdQyXqk3XsOPHnx-s/edit?usp=sharing)
 #### Class 03 - Thursday February 4
 * Discuss _ Ways of Seeing Sites_
 * In class exercise: Installing Git + Generating an SSH Key
