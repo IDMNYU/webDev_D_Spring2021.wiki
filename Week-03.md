@@ -1,5 +1,4 @@
 #### Class 05 - Tuesday February 9
-* < HTML >
 * In class exercise:
   * Continue setting up class sites
 
@@ -8,6 +7,7 @@
  
 #### Class 06 - Thursday February 11
 * Look at class home pages
+* < HTML >
 * Intro to CSS
 
 ###### This week's readings:   
