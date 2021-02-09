@@ -15,6 +15,6 @@ Class Participants:
 * Joshua 🤓 - [Joshua's class site 💩💩](https://joshuapro.github.io/)
 * Benjamin 😤 - [Class Site](https://benjyeve.github.io/WebDev.github.io/)
 * Frank 🌌
-* Sam ☀️
+* Sam ☀️ - [Class Site](https://sam-sengupta.github.io/)
 * Ruby - [Ruby's Site](https://rjc552.github.io/rjc552/)
 * Adam
