@@ -7,6 +7,7 @@
  
 #### Class 06 - Thursday February 11
 * Look at class home pages
+* The Last Web Dev workflow step! Prototyping using a local HTTP server
 * < HTML >
 * Intro to CSS
 
