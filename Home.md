@@ -2,7 +2,7 @@ Class Participants:
 * Rebecca 🌲  - [my great class site](https://rebleo.github.io/nyu/2021)
 * Landon 🐸 -[Landon's class site](https://milleniumy2kay.github.io/)
 * Kimberly
-* Sophie 🎆 - [Sophie's class site](https://sophie-xinyu-zhang.github.io/Class_Site/)
+* Sophie 🎆 - [Sophie's class site](https://sophie-xinyu-zhang.github.io/)
 * Kyle ☁️ - [Kyle's class site](https://kyllesu.github.io/)
 * Jeongin - [Jeongin's class site](https://jy3524.github.io/jy3524/)
 * Erin 🍟
