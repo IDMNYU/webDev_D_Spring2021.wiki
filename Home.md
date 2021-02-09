@@ -16,4 +16,5 @@ Class Participants:
 * Benjamin 😤 - [Class Site](https://benjyeve.github.io/WebDev.github.io/)
 * Frank 🌌
 * Sam ☀️
+* Ruby
 * Adam
