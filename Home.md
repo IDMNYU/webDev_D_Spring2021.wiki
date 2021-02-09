@@ -7,7 +7,7 @@ Class Participants:
 * Jeongin - [Jeongin's class site](https://jy3524.github.io/jy3524/)
 * Erin 🍟
 * Victor
-* Manav ß
+* Manav ß - [Class Site](https://manavzp.github.io/ms12453ClassSite/webdev2021.html)
 * Jason
 * Mitchell ツ
 * Charlie 🧿 [class site](https://leg-bone.github.io/leg-bone/)
