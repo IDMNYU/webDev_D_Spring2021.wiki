@@ -11,7 +11,7 @@ Class Participants:
 * Jason
 * Mitchell ツ
 * Charlie 🧿 [class site](https://leg-bone.github.io/leg-bone/)
-* Riley 🤠
+* Riley 🤠 [Riley's Site](https://rileygriem.github.io/griem-webdev.html)
 * Joshua 🤓 - [Joshua's class site 💩💩](https://joshuapro.github.io/)
 * Benjamin 😤 - [Class Site](https://benjyeve.github.io/)
 * Frank 🌌
