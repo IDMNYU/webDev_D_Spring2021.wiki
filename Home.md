@@ -1,6 +1,6 @@
 Class Participants:
 * Rebecca 🌲  - [my great class site](https://rebleo.github.io/nyu/2021)
-* Landon 🐸 -[Landon's class site](https://github.com/MilleniumY2Kay/LandonWebDesign)
+* Landon 🐸 -[Landon's class site](https://github.com/MilleniumY2Kay/LandonWebDesign/blob/main/index.html)
 * Kimberly
 * Sophie 🎆 - [Sophie's class site](https://sophie-xinyu-zhang.github.io/Class_Site/)
 * Kyle ☁️ - [Kyle's class site](https://kyllesu.github.io/)
