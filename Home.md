@@ -13,7 +13,7 @@ Class Participants:
 * Charlie 🧿 [class site](https://leg-bone.github.io/leg-bone/)
 * Riley 🤠
 * Joshua 🤓 - [Joshua's class site 💩💩](https://joshuapro.github.io/)
-* Benjamin 😤 - [Class Site](https://benjyeve.github.io/WebDev.github.io/)
+* Benjamin 😤 - [Class Site](https://benjyeve.github.io/)
 * Frank 🌌
 * Sam ☀️ - [Sam's Site](https://sam-sengupta.github.io/)
 * Ruby - [Ruby's Site](https://rjc552.github.io/rjc552/)
