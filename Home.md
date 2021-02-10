@@ -6,7 +6,7 @@ Class Participants:
 * Kyle ☁️ - [Kyle's class site](https://kyllesu.github.io/)
 * Jeongin - [Jeongin's class site](https://jy3524.github.io/jy3524/)
 * Erin 🍟 - [Erin's class site](https://erinpak.github.io/)
-* Victor
+* Victor - [Site] (https://euler27182.github.io/)
 * Manav ß - [Class Site](https://manavzp.github.io/)
 * Jason
 * Mitchell ツ
