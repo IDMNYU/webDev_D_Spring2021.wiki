@@ -16,5 +16,5 @@ Class Participants:
 * Benjamin 😤 - [Class Site](https://benjyeve.github.io/)
 * Frank 🌌
 * Sam ☀️ - [Sam's Site](https://sam-sengupta.github.io/)
-* Ruby - [Ruby's Site](https://rjc552.github.io/rjc552/)
+* Ruby - [Ruby's Site](https://rjc552.github.io)
 * Adam
