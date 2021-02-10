@@ -5,7 +5,7 @@ Class Participants:
 * Sophie 🎆 - [Sophie's class site](https://sophie-xinyu-zhang.github.io/)
 * Kyle ☁️ - [Kyle's class site](https://kyllesu.github.io/)
 * Jeongin - [Jeongin's class site](https://jy3524.github.io/jy3524/)
-* Erin 🍟
+* Erin 🍟 - [Erin's class site](https://erinpak.github.io/)
 * Victor
 * Manav ß - [Class Site](https://manavzp.github.io/)
 * Jason
