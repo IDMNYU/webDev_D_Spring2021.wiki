@@ -23,3 +23,4 @@ Work must be posted on this page by 8pm Monday evening. Use our Discord server t
 * Add your work to your class repo, push to Github + please post a link to your work by your name below before noon on Monday.
 
 ##### Student Work:
+Sophie Zhang - [week03 site](https://sophie-xinyu-zhang.github.io/week03/week03.html)
