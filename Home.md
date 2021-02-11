@@ -17,4 +17,4 @@ Class Participants:
 * Frank 🌌
 * Sam ☀️ - [Sam's Site](https://sam-sengupta.github.io/)
 * Ruby - [Ruby's Site](https://rjc552.github.io)
-* Adam
+* Adam - [Adam's Site](https://adamabuh.github.io)
