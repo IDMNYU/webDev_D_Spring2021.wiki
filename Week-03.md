@@ -25,3 +25,4 @@ Work must be posted on this page by 8pm Monday evening. Use our Discord server t
 ##### Student Work:
 * Sophie Zhang - [week03 site](https://sophie-xinyu-zhang.github.io/week03/week03.html)
 * Kyle Su - [week03 site](https://kyllesu.github.io/week03/bushLee.html)
+* Erin Pak - [week 3 site](https://erinpak.github.io/week%203/week%203.html)
