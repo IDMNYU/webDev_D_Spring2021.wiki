@@ -8,6 +8,12 @@
 #### Class 06 - Thursday February 11
 * Class cancelled
 
+#### Class 07 - Tuesday February 16
+* Look at class home pages
+* The Last Web Dev workflow step! Prototyping using a local HTTP server
+* < HTML >
+* Intro to CSS
+
 ###### This week's readings:   
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
   * [Long Live the Web](http://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berners Lee, 2010 
