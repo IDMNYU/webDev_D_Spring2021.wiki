@@ -20,10 +20,12 @@
 #### Assignment for Tuesday:
 Work must be posted on this page by 8pm Monday evening. Use our Discord server to ask one another for debugging help. 
 * Finish setting up your Github Pages repo. Publish it and post a link to the main page of [our wiki](https://github.com/IDMNYU/webDev_D_Spring2021/wiki).
+
+#### Assignment for Tuesday:
 * Write 1-3 paragraphs reflecting on the readings + use as content for your next HTML page. 
 * Create a new directory + give it a sensical name (week03 or the like) - remember this will become a part of your url. Inside create a new HTML document + create your response to the reading. 
 * Make sure to include at least two different images - one relative + one absolute. Use at least 6 different semantic HTML tags. Use some basic CSS to change color, make it nice / interesting to look at. Save your work locally.
-* Add your work to your class repo, push to Github + please post a link to your work by your name below before noon on Monday.
+* Add your work to your class repo, push to Github + please post a link to your work by your name below before 8pm on Wednesday.
 
 ##### Student Work:
 * Sophie Zhang - [week03 site](https://sophie-xinyu-zhang.github.io/week03/week03.html)
