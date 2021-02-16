@@ -9,7 +9,6 @@
 * Class cancelled
 
 #### Class 07 - Tuesday February 16
-* Look at class home pages
 * The Last Web Dev workflow step! Prototyping using a local HTTP server
 * < HTML >
 * Intro to CSS(?)
