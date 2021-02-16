@@ -12,7 +12,7 @@
 * Look at class home pages
 * The Last Web Dev workflow step! Prototyping using a local HTTP server
 * < HTML >
-* Intro to CSS
+* Intro to CSS(?)
 
 ###### This week's readings:   
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
