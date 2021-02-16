@@ -9,7 +9,7 @@ Class Participants:
 * Victor - [Site](https://euler27182.github.io/)
 * Manav ß - [Class Site](https://manavzp.github.io/)
 * Jason - [Jason's Class Site](https://jerios630.github.io/)
-* Mitchell ツ
+* Mitchell ツ - [Mitchell's Class Site](https://mlg583.github.io/)
 * Charlie 🧿 [class site](https://leg-bone.github.io/leg-bone/)
 * Riley 🤠 [Riley's Site](https://rileygriem.github.io/griem-webdev.html)
 * Joshua 🤓 - [Joshua's class site 💩💩](https://joshuapro.github.io/)
