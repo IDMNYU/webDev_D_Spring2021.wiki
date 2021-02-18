@@ -1,4 +1,4 @@
-#### Class 08 - Tuesday February 22
+#### Class 08 - Tuesday February 23
 * Discuss Bush / Lee Readings
 * Intro to CSS
 
