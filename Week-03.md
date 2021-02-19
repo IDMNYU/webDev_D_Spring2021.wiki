@@ -33,3 +33,4 @@ Work must be posted on this page by 8pm Monday evening. Use our Discord server t
 * Jeongin Yoon - [Week3 Site](https://jy3524.github.io/jy3524/Week3/)
 * Manav Shah - [Week 3 Site](https://manavzp.github.io/week03/readingresponse.html)
 * Joshua Young - [Week 3 site](https://joshuapro.github.io/assignment_two/assignment_two.html)
+* Riley Griem - [Week 3 site](https://rileygriem.github.io/Week-3/index-main.html)
