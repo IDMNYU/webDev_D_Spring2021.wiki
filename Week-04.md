@@ -11,6 +11,7 @@ This is an exercise in rapid prototyping and thinking outside the [box model](ht
 * FRank + Kyle
 * Jeongin + Erin
 * Landon + Adam
+* Benjamin + Sophie
 
 #### Class 09 - Thursday February 25
 * Discuss pair programming portraits
