@@ -1,6 +1,6 @@
 #### Class 08 - Tuesday February 23
 * Discuss Bush / Lee Readings
-* Sitemaps + Wireframes
+* [Sitemaps + Wireframes](https://docs.google.com/presentation/d/1Jfz0jisYpCn8menUhtFnb1ARVCSbWk6qwiocVNXqarY/edit#slide=id.g999b4b9e55_0_73)
 * Intro to CSS
 * Code Studio:
   * pair programming portraits -  Make an interactive portrait using the box model! No images of your selves allowed.
