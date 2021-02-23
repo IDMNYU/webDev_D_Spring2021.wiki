@@ -6,17 +6,28 @@
 
 #### Pair programming portrait assignment: 
 This is an exercise in rapid prototyping and thinking outside the [box model](https://developer.mozilla.org/en-US/docs/Learn/CSS/Building_blocks/The_box_model). In breakout rooms, tell your partner about yourself. Interests, likes, what you look like (cameras on may help ;) etc. Together discuss how you want to approach the portraits, do you want to try to create cartoon inspired likenesses in HTML + CSS? Or have a grid of images of yr partner’s fave foods, movies, etc. Using zoom’s white board function - create a wireframe to sketch out your idea for the portrait. Collaborate!! Make sure to **save your whiteboard wireframes** to post along with your finished site. 
-#### Pair programming portrarits:
-* FRank + Kyle
+Projects must include:
+0. Wireframe (saved as a png via Zoom) + hosted on your site
+1. External css styling
+2. Semantic html tags
+3. Box Model properties - [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding), [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border) + [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)
+4. At least TEN css properties not covered in class or sample code. 
+5. Wireframe + site published on Github pages and linked by your names below.
+
+
+#### Class 09 - Thursday February 25
+* Zoom whiteboard demo
+* Code Studio:
+  * pair programming portraits -  Make an interactive portrait using the box model! No images of your selves allowed.
+
+#### Pair programming pairs:
+* Frank + Kyle
 * Jeongin + Erin
 * Landon + Adam
 * Benjamin + Sophie
 
-#### Class 09 - Thursday February 25
-* Code Studio:
-  * pair programming portraits -  Make an interactive portrait using the box model! No images of your selves allowed.
-
 #### Assignment for Tuesday
+* Finish portraits
 * code exercise: [flexbox froggy](https://flexboxfroggy.com/) + [grid garden](https://cssgridgarden.com/)
 * Read: 
   * [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
