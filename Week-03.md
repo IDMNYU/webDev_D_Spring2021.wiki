@@ -35,3 +35,4 @@ Work must be posted on this page by 8pm Monday evening. Use our Discord server t
 * Joshua Young - [Week 3 site](https://joshuapro.github.io/assignment_two/assignment_two.html)
 * Riley Griem - [Week 3 site](https://rileygriem.github.io/Week-3/index-main.html)
 * Victor Sanz - [Site](https://euler27182.github.io/)
+* Benjamin Evelson - [Week 3 Site](https://benjyeve.github.io/week3/week3.html)
