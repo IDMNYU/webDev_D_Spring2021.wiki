@@ -1,5 +1,6 @@
 #### Class 08 - Tuesday February 23
 * Discuss Bush / Lee Readings
+* Sitemaps + Wireframes
 * Intro to CSS
 * Code Studio:
   * pair programming portraits -  Make an interactive portrait using the box model! No images of your selves allowed.
