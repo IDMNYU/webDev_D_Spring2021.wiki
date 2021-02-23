@@ -28,7 +28,6 @@ Projects must include:
 * Benjamin + Sophie
 
 #### Assignment for Tuesday
-* Finish portraits
 * code exercise: [flexbox froggy](https://flexboxfroggy.com/) + [grid garden](https://cssgridgarden.com/)
 * Read: 
   * [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
