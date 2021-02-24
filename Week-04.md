@@ -26,6 +26,7 @@ Projects must include:
 * Jeongin + Erin
 * Landon + Adam
 * Benjamin + Sophie
+* Manav + Sam
 
 #### Assignment for Tuesday
 * code exercise: [flexbox froggy](https://flexboxfroggy.com/) + [grid garden](https://cssgridgarden.com/)
