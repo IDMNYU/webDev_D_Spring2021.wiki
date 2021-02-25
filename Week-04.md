@@ -28,7 +28,7 @@ Projects must include:
 * Ruby + Victor
 * Charlie + Kimberly
 * Kyle + Mitchell
-* Jason + Sophie + Ben
+* Jason + Sophie - ([Wireframe Draft Click Here](https://github.com/Sophie-Xinyu-Zhang/Sophie-Xinyu-Zhang.github.io/blob/master/week04/wireframe_draft.png) and [Portrait Website for Jason](https://sophie-xinyu-zhang.github.io/week04/index.html)) + Ben
 
 #### Assignment for Tuesday
 * If you haven't already - finish your classmate portrait site and post by your names above.
