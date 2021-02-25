@@ -22,12 +22,14 @@ Projects must include:
 
 #### Pair programming pairs:
 * Rebecca - [my wireframe!](https://raw.githubusercontent.com/IDMNYU/webDev_A_Spring2021/main/week04/code/Whiteboard%5B1%5D-01.png) and [my site](https://raw.githubusercontent.com/IDMNYU/webDev_A_Spring2021/main/week04/code/crazy.png)
-* Frank + Kyle
 * Jeongin + Erin
 * Landon + Adam
-* Benjamin + Sophie
 * Manav + Sam
 * Josh + Riley
+* Ruby + Victor
+* Charlie + Kimberly
+* Kyle + Mitchell
+* Jason + Sophie
 
 #### Assignment for Tuesday
 * If you haven't already - finish your classmate portrait site and post by your names above.
