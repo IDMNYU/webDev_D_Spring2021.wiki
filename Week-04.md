@@ -16,7 +16,6 @@ Projects must include:
 
 
 #### Class 09 - Thursday February 25
-* Zoom whiteboard demo
 * Code Studio:
   * pair programming portraits -  Make an interactive portrait using the box model! No images of your selves allowed.
 
