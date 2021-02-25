@@ -28,7 +28,7 @@ Projects must include:
 * Ruby + Victor
 * Charlie + Kimberly
 * Kyle + Mitchell
-* Jason + Sophie
+* Jason + Sophie + Ben
 
 #### Assignment for Tuesday
 * If you haven't already - finish your classmate portrait site and post by your names above.
