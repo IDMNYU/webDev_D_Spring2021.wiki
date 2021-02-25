@@ -29,8 +29,10 @@ Projects must include:
 * Manav + Sam
 
 #### Assignment for Tuesday
-* code exercise: [flexbox froggy](https://flexboxfroggy.com/) + [grid garden](https://cssgridgarden.com/)
+* If you haven't already - finish your classmate portrait site and post by your names above.
+* Code exercise: [Flexbox froggy](https://flexboxfroggy.com/) + [Grid Garden](https://cssgridgarden.com/)
 * Read: 
   * [Web Work - A History of Internet Art](http://oldobjectsnewideas.com/_reading/greene_netart.pdf) - Rachel Greene, 2000
-  * https://www.nytimes.com/2019/01/23/arts/design/internet-art-new-museum-rhizome.html - 2019
-  * https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html - May 2020
+  * [The Art of the Internet, Restored and Out in the World](https://www.nytimes.com/2019/01/23/arts/design/internet-art-new-museum-rhizome.html) - 2019
+  * [With Galleries Closed, a Moment for Net Artists to Shine](https://www.nytimes.com/2020/05/06/arts/net-artists-galleries-coronavirus.html) - May 2020
+* Spend time looking at projects on [Rhizome's net.art Anthology](https://anthology.rhizome.org/) and/or [Chronus Art Center's last three exhibitions - all which were mounted during the pandemic](http://www.chronusartcenter.org/en/exhibition/)- note projects you are interested in presenting for the class
