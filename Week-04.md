@@ -11,7 +11,7 @@ Projects must include:
 1. External css styling
 2. Semantic html tags
 3. Box Model properties - [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding), [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border) + [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)
-4. At least TEN css properties not covered in class or sample code. 
+4. At least [TEN css properties](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference#index)  not covered in class or sample code. 
 5. Wireframe + site published on Github pages and linked by your names below.
 
 
