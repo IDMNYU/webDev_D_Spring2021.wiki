@@ -27,6 +27,7 @@ Projects must include:
 * Landon + Adam
 * Benjamin + Sophie
 * Manav + Sam
+* Josh + Riley
 
 #### Assignment for Tuesday
 * If you haven't already - finish your classmate portrait site and post by your names above.
