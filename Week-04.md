@@ -24,7 +24,7 @@ Projects must include:
 * Jeongin + Erin
 * Landon + Adam
 * Manav + Sam
-* Josh - ([wireframe](https://github.com/Joshuapro/Joshuapro.github.io/blob/master/wireframe.pdf) and [Josh's portrait for Riley](https://joshuapro.github.io/portrait/portrait.html)) + Riley
+* Josh - ([wireframe](https://github.com/Joshuapro/Joshuapro.github.io/blob/master/wireframe.pdf) and [Josh's portrait of Riley](https://joshuapro.github.io/portrait/portrait.html)) + Riley
 * Ruby + Victor
 * Charlie + Kimberly
 * Kyle + Mitchell
