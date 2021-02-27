@@ -27,7 +27,7 @@ Projects must include:
 * Josh - ([wireframe](https://github.com/Joshuapro/Joshuapro.github.io/blob/master/wireframe.pdf) and [Josh's portrait of Riley](https://joshuapro.github.io/portrait/portrait.html)) + Riley
 * Ruby + Victor
 * Charlie + Kimberly
-* Kyle + Mitchell
+* Kyle + Mitchell - ([Wireframe](https://github.com/kyllesu/kyllesu.github.io/blob/main/wireframe.png) and [Kyle's portrait of Mitchell](https://github.com/kyllesu/kyllesu.github.io/blob/main/week04/portrait.html)
 * Jason + Sophie - ([Wireframe Draft Click Here](https://github.com/Sophie-Xinyu-Zhang/Sophie-Xinyu-Zhang.github.io/blob/master/week04/wireframe_draft.png) and [Portrait Website for Jason](https://sophie-xinyu-zhang.github.io/week04/index.html)) + Ben
 
 #### Assignment for Tuesday
