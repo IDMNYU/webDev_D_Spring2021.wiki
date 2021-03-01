@@ -21,7 +21,7 @@ Projects must include:
 
 #### Pair programming pairs:
 * Rebecca - [my wireframe!](https://raw.githubusercontent.com/IDMNYU/webDev_A_Spring2021/main/week04/code/Whiteboard%5B1%5D-01.png) and [my site](https://raw.githubusercontent.com/IDMNYU/webDev_A_Spring2021/main/week04/code/crazy.png)
-* Jeongin ([Wireframe](https://raw.githubusercontent.com/jy3524/jy3524/gh-pages/Week4/Whiteboard_JY.png) and [Screenshot](https://raw.githubusercontent.com/jy3524/jy3524/gh-pages/Week4/Portrait.JY.png) and [Jeongin's Portrait of Erin](https://jy3524.github.io/jy3524/Week4/)) + Erin
+* Jeongin ([Wireframe](https://raw.githubusercontent.com/jy3524/jy3524/gh-pages/Week4/Whiteboard_JY.png) and [Screenshot](https://raw.githubusercontent.com/jy3524/jy3524/gh-pages/Week4/Portrait.JY.png) and [Jeongin's Portrait of Erin](https://jy3524.github.io/jy3524/Week4/)) + Erin ([Wireframe](https://erinpak.github.io/week%204/Wireframe.png) and [Erin's Portrait of Jeongin](https://erinpak.github.io/week%204/jeongin%20portrait.html)
 * Landon + Adam
 * Manav + Sam
 * Josh - ([wireframe](https://github.com/Joshuapro/Joshuapro.github.io/blob/master/wireframe.pdf) and [Josh's portrait of Riley](https://joshuapro.github.io/portrait/portrait.html)) + Riley
