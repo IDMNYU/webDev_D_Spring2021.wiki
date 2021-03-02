@@ -15,3 +15,5 @@
 #### Assignment for Tuesday
 1. Finish you presentation web site. Come to class prepared to do your presentation. If you are an asynch student, please record your presentation and post to discord. Post a link to your finished sites below.
 2. Think about what you want to make for your midterm project. 
+
+#### net.art pair programming presentation sites:
