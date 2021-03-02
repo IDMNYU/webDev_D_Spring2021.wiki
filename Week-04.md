@@ -28,7 +28,7 @@ Projects must include:
 * Ruby [Victor Portrait](https://rjc552.github.io/Portrait.html)+ Victor
 * Charlie [Charlie's portrait of Kim](https://leg-bone.github.io/week4.html) + Kimberly
 * Kyle - ([Wireframe](https://github.com/kyllesu/kyllesu.github.io/blob/main/wireframe.png) and [Kyle's portrait of Mitchell](https://kyllesu.github.io/week04/portrait.html)) + Mitchell
-* Jason + Sophie - ([Wireframe Draft Click Here](https://github.com/Sophie-Xinyu-Zhang/Sophie-Xinyu-Zhang.github.io/blob/master/week04/wireframe_draft.png) and [Portrait Website for Jason](https://sophie-xinyu-zhang.github.io/week04/index.html)) + Ben ([Wireframe Draft](https://github.com/benjyeve/benjyeve.github.io/blob/main/week4/wireframe.jpg) and [Portrait](https://benjyeve.github.io/week4/portrait.html)) 
+* Jason + Sophie - ([Wireframe Draft Click Here](https://github.com/Sophie-Xinyu-Zhang/Sophie-Xinyu-Zhang.github.io/blob/master/week04/wireframe_draft.png) and [Portrait Website for Jason](https://sophie-xinyu-zhang.github.io/week04/index.html)) [Jason's Portrait Website for Ben](https://jerios630.github.io/week4/portrait.html) + Ben ([Wireframe Draft](https://github.com/benjyeve/benjyeve.github.io/blob/main/week4/wireframe.jpg) and [Portrait](https://benjyeve.github.io/week4/portrait.html)) 
 
 #### Assignment for Tuesday
 * If you haven't already - finish your classmate portrait site and post by your names above.
