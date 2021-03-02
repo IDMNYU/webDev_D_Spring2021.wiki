@@ -3,7 +3,7 @@
 * responsive web 
   * flex + grid display
 * [net.art](https://anthology.rhizome.org/)
-* Intro to pair programming presentation net.art project
+* [Intro to pair programming presentation net.art project](https://github.com/IDMNYU/webDev_D_Spring2021/blob/main/week05/net_art.md)
 
 #### Assignment for Thursday:
 * If you don't already know who you want to work with - pick three works you would be interested in presenting and post your list of top three picks to Discord serverD by 4pm Wednesday. Rebecca will pair folks up from there. If you would like to work with someone in particular - reach out to them and then dm or email me. 
