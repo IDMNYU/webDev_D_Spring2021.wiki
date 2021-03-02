@@ -5,6 +5,8 @@
 * [net.art](https://anthology.rhizome.org/)
 * Intro to pair programming presentation net.art project
 
-
+#### Assignment for Thursday:
+* If you don't already know who you want to work with - pick three works you would be interested in presenting and post your list of top three picks to Discord serverA by 8pm EST Tuesday. Rebecca will pair folks up from there. If you would like to work with someone in particular - reach out to them and then dm or email me. 
+* Be prepared to meet with your partner over Zoom. Look at the work together and talk about the experience of looking at it. Make notes - this conversation will lead to your talking points in the presentation. Take screen shots and/or recordings of yourself interacting with the work. If you each have a different experience of the piece - great! Show us and talk about the differences. Not simply "i liked it, s/he didn't" but actually what you each materially experienced on your different screens. 
 #### Class 11 - Thursday March 4
 * Net.Art Pair Programming Presentation studio
