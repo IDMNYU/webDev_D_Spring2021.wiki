@@ -2,6 +2,6 @@
 * Midterm User Testing This Week + Midterms Due
 
 #### Class 13 - Thursday March 18
-* Midterms
+* Midterm code studio (class optional)
 
 [🌴 Spring break long weekend]
