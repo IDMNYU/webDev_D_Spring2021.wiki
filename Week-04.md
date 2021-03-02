@@ -25,7 +25,7 @@ Projects must include:
 * Landon + Adam
 * Manav ([wireframe](https://manavzp.github.io/week04/wireframe.png) and [Manav's portrait of Sam](https://manavzp.github.io/week04/samportrait.html)) + Sam 
 * Josh - ([wireframe](https://github.com/Joshuapro/Joshuapro.github.io/blob/master/wireframe.pdf) and [Josh's portrait of Riley](https://joshuapro.github.io/portrait/portrait.html)) + Riley
-* Ruby + Victor
+* Ruby [Victor Portrait](https://rjc552.github.io/Portrait.html)+ Victor
 * Charlie + Kimberly
 * Kyle - ([Wireframe](https://github.com/kyllesu/kyllesu.github.io/blob/main/wireframe.png) and [Kyle's portrait of Mitchell](https://kyllesu.github.io/week04/portrait.html)) + Mitchell
 * Jason + Sophie - ([Wireframe Draft Click Here](https://github.com/Sophie-Xinyu-Zhang/Sophie-Xinyu-Zhang.github.io/blob/master/week04/wireframe_draft.png) and [Portrait Website for Jason](https://sophie-xinyu-zhang.github.io/week04/index.html)) + Ben
