@@ -4,4 +4,5 @@
 #### Class 13 - Thursday March 18
 * Midterm code studio (class optional)
 
-[🌴 Spring break long weekend]
+#### Midterm Projects Due by Friday March 19th at 11:59pm
+*
