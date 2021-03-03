@@ -24,7 +24,7 @@ Projects must include:
 * Jeongin ([Wireframe](https://raw.githubusercontent.com/jy3524/jy3524/gh-pages/Week4/Whiteboard_JY.png) and [Screenshot](https://raw.githubusercontent.com/jy3524/jy3524/gh-pages/Week4/Portrait.JY.png) and [Jeongin's Portrait of Erin](https://jy3524.github.io/jy3524/Week4/)) + Erin ([Wireframe](https://erinpak.github.io/week%204/Wireframe.png) and [Erin's Portrait of Jeongin](https://erinpak.github.io/week%204/jeongin%20portrait.html))
 * Landon + Adam ([Portrait of Adam](https://milleniumy2kay.github.io/portrait.html))([Wireframe for Adam](https://milleniumy2kay.github.io/wireframe.html))
 * Manav ([wireframe](https://manavzp.github.io/week04/wireframe.png) and [Manav's portrait of Sam](https://manavzp.github.io/week04/samportrait.html)) + Sam 
-* Josh - ([wireframe](https://github.com/Joshuapro/Joshuapro.github.io/blob/master/wireframe.pdf) and [Josh's portrait of Riley](https://joshuapro.github.io/portrait/portrait.html)) + Riley
+* Josh - ([wireframe](https://github.com/Joshuapro/Joshuapro.github.io/blob/master/wireframe.pdf) and [Josh's portrait of Riley](https://joshuapro.github.io/portrait/portrait.html)) + Riley [Riley's portrait of Josh](https://rileygriem.github.io/Week-4/Portrait.html) and [Wireframe](https://rileygriem.github.io/Week-4/Whiteboard.pdf)
 * Ruby [Victor Portrait](https://rjc552.github.io/Portrait.html)+ Victor [Ruby's Portrait](https://euler27182.github.io/index3.html)
 * Charlie [Charlie's portrait of Kim](https://leg-bone.github.io/week4.html) + Kimberly
 * Kyle - ([Wireframe](https://github.com/kyllesu/kyllesu.github.io/blob/main/wireframe.png) and [Kyle's portrait of Mitchell](https://kyllesu.github.io/week04/portrait.html)) + Mitchell
