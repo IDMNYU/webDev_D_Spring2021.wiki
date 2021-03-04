@@ -22,7 +22,7 @@
 * Josh + Sophi - the Love
 * Jason + Adam - Mezangelle
 * Landon + Charlie - Hyper Obejct
-* Kyle + Mitchell - ??
+* Kyle + Mitchell - One Terabyte of Kilobyte Age
 * Riely + Kim - Into Time
 * Manav + Reily - ??
 ### the folks below do not have partners. If you partner up let me know.
