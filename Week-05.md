@@ -17,7 +17,7 @@
 2. Think about what you want to make for your midterm project. 
 
 #### net.art pair programming presentation sites:
-1. Erin + Jeongin
+1. Erin + Jeongin - Into Time
 2. Josh + Sophi - the Love
 3. Jason + Adam - Mezangelle
 4. Landon + Charlie - Hyper Obejct
