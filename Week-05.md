@@ -17,14 +17,14 @@
 2. Think about what you want to make for your midterm project. 
 
 #### net.art pair programming presentation sites:
-1. Erin + Jeongin - [Into Time](https://anthology.rhizome.org/intotime-com) - RAFAËL ROZENDAAL, 2010
+* Erin + Jeongin - [Into Time](https://anthology.rhizome.org/intotime-com) - RAFAËL ROZENDAAL, 2010
   * Ering + Jeongin's presentation web site - forthcomming
-2. Josh + Sophi - the Love
-3. Jason + Adam - Mezangelle
-4. Landon + Charlie - Hyper Obejct
-5. Kyle + Mitchell - ??
-6. Riely + Kim - Into Time
-7. Manav + Reily - ??
+* Josh + Sophi - the Love
+* Jason + Adam - Mezangelle
+* Landon + Charlie - Hyper Obejct
+* Kyle + Mitchell - ??
+* Riely + Kim - Into Time
+* Manav + Reily - ??
 ### the folks below do not have partners. If you partner up let me know.
 8. Sam - ??
 9. Ben - ??
