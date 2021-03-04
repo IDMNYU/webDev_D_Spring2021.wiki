@@ -24,7 +24,7 @@
 * Landon + Charlie - Hyper Obejct
 * Kyle + Mitchell - One Terabyte of Kilobyte Age
 * Riely + Kim - Into Time
-* Manav + Reily - ??
+* Manav + Ruby - Dollie clone
 ### the folks below do not have partners. If you partner up let me know.
 8. Sam - ??
 9. Ben - ??
