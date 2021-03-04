@@ -14,7 +14,7 @@ Class Participants:
 * Riley 🤠 [Riley's Site](https://rileygriem.github.io/griem-webdev.html)
 * Joshua 🤓 - [Joshua's class site 💩💩](https://joshuapro.github.io/)
 * Benjamin 😤 - [Class Site](https://benjyeve.github.io/)
-* Frank 🌌 - [site](DevelopingFrank.github.io)
+* Frank 🌌 - [site](http://DevelopingFrank.github.io)
 * Sam ☀️ - [Sam's Site](https://sam-sengupta.github.io/)
 * Ruby - [Ruby's Site](https://rjc552.github.io)
 * Adam - [Adam's Site](https://adamabuh.github.io)
