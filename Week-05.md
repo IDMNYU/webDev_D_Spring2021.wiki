@@ -29,4 +29,4 @@
 8. Sam - ??
 9. Ben - ??
 10. Frank - ??
-11. Victor - [Starrynight](https://anthology.rhizome.org/starrynight)
+11. Victor - Self-partnered [Starrynight](https://anthology.rhizome.org/starrynight)
