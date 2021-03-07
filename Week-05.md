@@ -19,7 +19,7 @@
 #### net.art pair programming presentation sites:
 * Erin + Jeongin - [Into Time](https://anthology.rhizome.org/intotime-com) - RAFAËL ROZENDAAL, 2010
   * Erin + Jeongin's presentation web site - [Presentation Link](https://jy3524.github.io/jy3524/Week5/index.html)
-* Josh + Sophi - the Love
+* Josh + Sophi - the Love - [Presentation](https://sophie-xinyu-zhang.github.io/net.art_proj/slides_and_images/index.html)
 * Jason + Adam - Mezangelle
 * Landon + Charlie - Hyper Obejct
 * Kyle + Mitchell - One Terabyte of Kilobyte Age
