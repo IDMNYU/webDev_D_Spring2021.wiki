@@ -22,7 +22,7 @@
 * Josh + Sophi - the Love - [Presentation](https://sophie-xinyu-zhang.github.io/net.art_proj/slides_and_images/index.html) + [Wireframe](https://github.com/Joshuapro/Joshuapro.github.io/blob/master/Pair_programming/netart_wireframe.JPG)
 * Jason + Adam - Mezangelle
 * Landon + Charlie - Hyper Obejct
-* Kyle + Mitchell - One Terabyte of Kilobyte Age
+* Kyle + Mitchell - One Terabyte of Kilobyte Age - [Presentation](https://kyllesu.github.io/week05/project.html)
 * Riely + Kim - Into Time
 * Manav + Ruby - Dollie clone
 ### the folks below do not have partners. If you partner up let me know.
