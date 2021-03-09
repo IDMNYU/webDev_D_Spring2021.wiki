@@ -24,7 +24,7 @@
 * Landon + Charlie - Hyper Obejct
 * Kyle + Mitchell - One Terabyte of Kilobyte Age - [Presentation](https://kyllesu.github.io/week05/project.html)
 * Riely + Kim - Into Time
-* Manav + Ruby - Dollie clone[Dollie Clone](https://manavzp.github.io/week05/artresponse.html)
+* Manav + Ruby - [Dollie Clone](https://manavzp.github.io/week05/artresponse.html)
 ### the folks below do not have partners. If you partner up let me know.
 8. Sam - ??
 9. Ben - ??
