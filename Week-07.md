@@ -6,4 +6,5 @@
 
 #### Midterm Projects Due by Friday March 19th at 11:59pm
 Post a link to your project below
-*
+#### Midterm Project Websites:
+* Your name - [Project title]()
