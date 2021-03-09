@@ -20,7 +20,7 @@
 * Erin + Jeongin - [Into Time](https://anthology.rhizome.org/intotime-com) - RAFAËL ROZENDAAL, 2010
   * Erin + Jeongin's presentation web site - [Presentation Link](https://jy3524.github.io/jy3524/Week5/index.html)
 * Josh + Sophi - the Love - [Presentation](https://sophie-xinyu-zhang.github.io/net.art_proj/slides_and_images/index.html) + [Wireframe](https://github.com/Joshuapro/Joshuapro.github.io/blob/master/Pair_programming/netart_wireframe.JPG)
-* Jason + Adam - Mezangelle
+* Jason + Adam - [Mezangelle](https://jerios630.github.io/week5/homepage.html) 
 * Landon + Charlie - Hyper Obejct [wireframe](https://drive.google.com/file/d/1_68iiwZUZKPUuycUpnr0bUecPIyPsDwV/view?usp=sharing) + [presentation](https://leg-bone.github.io/netartproject.html)
 * Kyle + Mitchell - One Terabyte of Kilobyte Age - [Presentation](https://kyllesu.github.io/week05/project.html)
 * Riely + Kim - Into Time
