@@ -1,6 +1,6 @@
 #### Class 10 - Tuesday March 9
 * Pair programming presentations
-* Midterm intro
+* [Midterm intro](https://github.com/IDMNYU/webDev_D_Spring2021/blob/main/week06/mdtrm.md)
 
 
 
