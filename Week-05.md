@@ -23,7 +23,7 @@
 * Jason + Adam - [Mezangelle](https://jerios630.github.io/week5/homepage.html) 
 * Landon + Charlie - Hyper Obejct [wireframe](https://drive.google.com/file/d/1_68iiwZUZKPUuycUpnr0bUecPIyPsDwV/view?usp=sharing) + [presentation](https://leg-bone.github.io/netartproject.html)
 * Kyle + Mitchell - One Terabyte of Kilobyte Age - [Presentation](https://kyllesu.github.io/week05/project.html)
-* Riely + Kim - Into Time
+* Riely + Kim - Into Time - [Presentation](https://rileygriem.github.io/Week-5/index1.html)
 * Manav + Ruby - [Dollie Clone](https://manavzp.github.io/week05/artresponse.html)
 ### the folks below do not have partners. If you partner up let me know.
 8. Sam - ??
