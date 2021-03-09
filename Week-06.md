@@ -1,5 +1,6 @@
 #### Class 10 - Tuesday March 9
 * Pair programming presentations
+* Midterm intro
 * CSS Animations
 
 
