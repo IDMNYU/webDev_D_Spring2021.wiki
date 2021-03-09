@@ -25,8 +25,9 @@
 * Kyle + Mitchell - One Terabyte of Kilobyte Age - [Presentation](https://kyllesu.github.io/week05/project.html)
 * Riley + Kim - Into Time - [Presentation](https://rileygriem.github.io/Week-5/index1.html)
 * Manav + Ruby - [Dollie Clone](https://manavzp.github.io/week05/artresponse.html)
+* Victor - Self-partnered [Starrynight](https://anthology.rhizome.org/starrynight) [StarryNight My page](https://euler27182.github.io/art.html)
+
 ### the folks below do not have partners. If you partner up let me know.
 8. Sam - ??
 9. Ben - ??
 10. Frank - ??
-11. Victor - Self-partnered [Starrynight](https://anthology.rhizome.org/starrynight) [StarryNight My page](https://euler27182.github.io/art.html)
