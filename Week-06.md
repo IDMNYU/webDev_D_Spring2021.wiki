@@ -15,3 +15,7 @@
 * Discuss midterm project ideas
 * Design principles
 * CSS Animations
+
+#### Assignment for Next week
+* Work on your midterm. Have a functional prototype for user testing in Tuesday's class. 
+* We will not meet formally on Thursday. Instead use it as time to work on your midterm.
