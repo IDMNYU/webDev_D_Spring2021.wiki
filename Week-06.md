@@ -18,6 +18,7 @@
   * Rebecca's example -  [MDN List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
   * Rebecca's other example - [MDN Using CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
   * Jason, Mitchell, and Riley's Resource - [CSS Gradient Animator](https://www.gradient-animator.com/)
+  * Manav, Adam, Charlie, and Kyle's Resource - [CSS Animation tricks](https://css-tricks.com/almanac/properties/a/animation/)
 
 
 #### Assignment for Next week
