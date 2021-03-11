@@ -19,7 +19,7 @@
   * Rebecca's other example - [MDN Using CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
   * Jason, Mitchell, and Riley's Resource - [CSS Gradient Animator](https://www.gradient-animator.com/)
   * Manav, Adam, Charlie, and Kyle's Resource - [CSS Animation tricks](https://css-tricks.com/almanac/properties/a/animation/)
-
+  * Landon, Sophie, and Jeongin's Resource - [CSS Animation tricks](https://css-tricks.com/css-animation-tricks/)
 
 #### Assignment for Next week
 * Work on your midterm. Have a functional prototype for user testing in Tuesday's class. 
