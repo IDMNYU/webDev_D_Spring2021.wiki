@@ -20,7 +20,7 @@
   * Jason, Mitchell, and Riley's Resource - [CSS Gradient Animator](https://www.gradient-animator.com/)
   * Manav, Adam, Charlie, and Kyle's Resource - [CSS Animation tricks](https://css-tricks.com/almanac/properties/a/animation/)
   * Landon, Sophie, and Jeongin's Resource - [CSS Animation tricks](https://css-tricks.com/css-animation-tricks/)
-  * Joshua, Erin, Kimberly's Resource - [Text Typing Animation] (https://css-tricks.com/snippets/css/typewriter-effect/)
+  * Joshua, Erin, Kimberly's Resource - [Text Typing Animation](https://css-tricks.com/snippets/css/typewriter-effect/)
 
 
 #### Assignment for Next week
