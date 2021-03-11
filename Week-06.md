@@ -16,6 +16,7 @@
 * CSS Animation studio + midterm discussion
 * Student CSS Animation Resources:
   * Rebecca's example -  [MDN List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
+  * Rebecca's other example - [MDN Using CSS animations](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Animations/Using_CSS_animations)
 
 
 #### Assignment for Next week
