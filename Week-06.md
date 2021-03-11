@@ -13,8 +13,10 @@
 
 #### Class 11 - Thursday March 11
 * Discuss midterm project ideas
-* Design principles
-* CSS Animations
+* CSS Animation studio + midterm discussion
+* Student CSS Animation Resources:
+  * Rebecca's example -  [MDN List of Animatable CSS Properties](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animated_properties)
+
 
 #### Assignment for Next week
 * Work on your midterm. Have a functional prototype for user testing in Tuesday's class. 
