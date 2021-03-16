@@ -3,6 +3,7 @@
 * prototypes:
   * Manav Shah - [Midterm](https://manavzp.github.io/midterm/midterm.html)
   * charlie - [project](https://legbone.net/)
+  * Sophie Zhang - [- Engraved -](https://sophie-xinyu-zhang.github.io/midterm/index.html)
   
 #### Class 13 - Thursday March 18
 * Midterm code studio - no class
@@ -11,4 +12,5 @@
 Post a link to your project below
 #### Midterm Project Websites:
 * Your name - [Project title]()
-* Sophie Zhang - [- Engraved -](https://sophie-xinyu-zhang.github.io/midterm/index.html)
+* sophie i moved your link so this area will be for finished sites. 
+* if you are posting your prototype for user testing please do so above ^^
