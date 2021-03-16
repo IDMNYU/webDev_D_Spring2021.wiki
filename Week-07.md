@@ -2,6 +2,7 @@
 * Midterm User Testing 
 * prototypes:
   * Manav Shah - [Midterm](https://manavzp.github.io/midterm/midterm.html)
+  * charlie - [project](https://legbone.net/)
   
 #### Class 13 - Thursday March 18
 * Midterm code studio - no class
