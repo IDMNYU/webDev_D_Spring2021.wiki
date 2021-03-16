@@ -4,6 +4,7 @@
   * Manav Shah - [Midterm](https://manavzp.github.io/midterm/midterm.html)
   * charlie - [project](https://legbone.net/)
   * Sophie Zhang - [- Engraved -](https://sophie-xinyu-zhang.github.io/midterm/index.html)
+  * Jeongin Yoon - [Prototype](https://jy3524.github.io/jy3524/Midterm/)
   
 #### Class 13 - Thursday March 18
 * Midterm code studio - no class
