@@ -9,3 +9,4 @@ Post a link to your project below
 #### Midterm Project Websites:
 * Your name - [Project title]()
 * Sophie Zhang - [- Engraved -](https://sophie-xinyu-zhang.github.io/midterm/index.html)
+* Manav Shah - [Midterm](https://manavzp.github.io/midterm/midterm.html)
