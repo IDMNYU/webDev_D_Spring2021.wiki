@@ -6,6 +6,7 @@
   * Sophie Zhang - [- Engraved -](https://sophie-xinyu-zhang.github.io/midterm/index.html)
   * Jeongin Yoon - [Prototype](https://jy3524.github.io/jy3524/Midterm/)
   * Joshua Young - [Prototype](https://joshuapro.github.io/midterm_project/index.html)
+  * Riley Griem - [Prototype](https://rileygriem.github.io/Week-7/index.html)
 
   
 #### Class 13 - Thursday March 18
