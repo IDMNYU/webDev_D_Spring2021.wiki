@@ -1,6 +1,8 @@
 #### Class 12 - Tuesday March 16
 * Midterm User Testing 
-
+* prototypes:
+  * Manav Shah - [Midterm](https://manavzp.github.io/midterm/midterm.html)
+  
 #### Class 13 - Thursday March 18
 * Midterm code studio - no class
 
@@ -9,4 +11,3 @@ Post a link to your project below
 #### Midterm Project Websites:
 * Your name - [Project title]()
 * Sophie Zhang - [- Engraved -](https://sophie-xinyu-zhang.github.io/midterm/index.html)
-* Manav Shah - [Midterm](https://manavzp.github.io/midterm/midterm.html)
