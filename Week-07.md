@@ -19,3 +19,4 @@ Post a link to your project below
 * Your name - [Project title]()
 * sophie i moved your link so this area will be for finished sites. 
 * if you are posting your prototype for user testing please do so above ^^
+* Victor - [Midterm](https://euler27182.github.io/midterm1.html)
