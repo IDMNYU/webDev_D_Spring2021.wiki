@@ -7,6 +7,8 @@
   * Joshua Young - [Prototype](https://joshuapro.github.io/midterm_project/index.html)
   * Riley Griem - [Prototype](https://rileygriem.github.io/Week-7/index.html)
   * Ruby Cardozo - [prototype](https://rjc552.github.io/Midterm/Midterm.html)
+  
+ 
 
   
 #### Class 13 - Thursday March 18
@@ -25,3 +27,4 @@ Post a link to your project below
 * Manav Shah - [Totally Normal Portfolio](https://manavzp.github.io/midterm/midterm.html)
 * Erin Pak - [the solar system](https://erinpak.github.io/week%206/midterm.html)
 * Mitchell - [My Portfolio](http://mlg583.github.io/midterm.html)
+* Kyle Su - [Midterm](https://kyllesu.github.io/midterm/midterm.html)
