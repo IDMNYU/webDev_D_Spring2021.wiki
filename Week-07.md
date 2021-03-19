@@ -20,4 +20,4 @@ Post a link to your project below
 * if you are posting your prototype for user testing please do so above ^^
 * Victor - [Midterm](https://euler27182.github.io/midterm1.html)
 * Sophie Zhang - [- Engraved -](https://sophie-xinyu-zhang.github.io/midterm/index.html)
-* Jeongin Yoon - [Korean Words with Interactive Web](https://jy3524.github.io/jy3524/Midterm/)
+* Jeongin Yoon - [Korean Words](https://jy3524.github.io/jy3524/Midterm/)
