@@ -23,3 +23,4 @@ Post a link to your project below
 * Jeongin Yoon - [Korean Words](https://jy3524.github.io/jy3524/Midterm/)
 * Joshua Young - [BITCOIN](https://joshuapro.github.io/midterm_project/index.html)
 * Manav Shah - [Totally Normal Portfolio](https://manavzp.github.io/midterm/midterm.html)
+* Erin Pak - [the solar system](https://erinpak.github.io/week%206/midterm.html)
