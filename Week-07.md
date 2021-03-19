@@ -21,3 +21,4 @@ Post a link to your project below
 * Victor - [Midterm](https://euler27182.github.io/midterm1.html)
 * Sophie Zhang - [- Engraved -](https://sophie-xinyu-zhang.github.io/midterm/index.html)
 * Jeongin Yoon - [Korean Words](https://jy3524.github.io/jy3524/Midterm/)
+* Joshua Young - [BITCOIN](https://joshuapro.github.io/midterm_project/index.html)
