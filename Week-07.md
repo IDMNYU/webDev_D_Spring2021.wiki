@@ -24,3 +24,4 @@ Post a link to your project below
 * Joshua Young - [BITCOIN](https://joshuapro.github.io/midterm_project/index.html)
 * Manav Shah - [Totally Normal Portfolio](https://manavzp.github.io/midterm/midterm.html)
 * Erin Pak - [the solar system](https://erinpak.github.io/week%206/midterm.html)
+* Mitchell - [My Portfolio](http://mlg583.github.io/midterm.html)
