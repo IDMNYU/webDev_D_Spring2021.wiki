@@ -28,3 +28,4 @@ Post a link to your project below
 * Erin Pak - [the solar system](https://erinpak.github.io/week%206/midterm.html)
 * Mitchell - [My Portfolio](http://mlg583.github.io/midterm.html)
 * Kyle Su - [Midterm](https://kyllesu.github.io/midterm/midterm.html)
+* Sam Sengupta - [sam's art corner](https://sam-sengupta.github.io/midterm_project/midterm_project.html)
