@@ -3,7 +3,6 @@
 * prototypes:
   * Manav Shah - [Midterm](https://manavzp.github.io/midterm/midterm.html)
   * charlie - [project](https://legbone.net/)
-  * Sophie Zhang - [- Engraved -](https://sophie-xinyu-zhang.github.io/midterm/index.html)
   * Jeongin Yoon - [Prototype](https://jy3524.github.io/jy3524/Midterm/)
   * Joshua Young - [Prototype](https://joshuapro.github.io/midterm_project/index.html)
   * Riley Griem - [Prototype](https://rileygriem.github.io/Week-7/index.html)
@@ -20,3 +19,4 @@ Post a link to your project below
 * sophie i moved your link so this area will be for finished sites. 
 * if you are posting your prototype for user testing please do so above ^^
 * Victor - [Midterm](https://euler27182.github.io/midterm1.html)
+* Sophie Zhang - [- Engraved -](https://sophie-xinyu-zhang.github.io/midterm/index.html)
