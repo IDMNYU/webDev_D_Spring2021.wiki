@@ -30,3 +30,4 @@ Post a link to your project below
 * Kyle Su - [Midterm](https://kyllesu.github.io/midterm/midterm.html)
 * Sam Sengupta - [sam's art corner](https://sam-sengupta.github.io/midterm_project/midterm_project.html)
 * Ruby Cardozo - [Portfolio (ongoing)](https://rjc552.github.io/Midterm/Midterm.html)
+* Riley Griem - [Recruitment Website](https://rileygriem.github.io/Week-7/index.html)
