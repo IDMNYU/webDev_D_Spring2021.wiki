@@ -31,3 +31,4 @@ Post a link to your project below
 * Sam Sengupta - [sam's art corner](https://sam-sengupta.github.io/midterm_project/midterm_project.html)
 * Ruby Cardozo - [Portfolio (ongoing)](https://rjc552.github.io/Midterm/Midterm.html) --[wireframe/design](https://github.com/rjc552/rjc552.github.io/blob/main/Midterm/wireframe:design.pdf)
 * Riley Griem - [Recruitment Website](https://rileygriem.github.io/Week-7/index.html)
+* Jason Rios - [Sleeping Safety](https://jerios630.github.io/week7/home.html)
