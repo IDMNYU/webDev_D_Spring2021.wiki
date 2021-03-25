@@ -1,6 +1,3 @@
-#### Class 14 - Tuesday March 23
-* Look at + Discuss midterm projects
-
 #### Class 15 - Thursday March 25
 * Look at + Discuss midterm projects
 * Intro to JS
