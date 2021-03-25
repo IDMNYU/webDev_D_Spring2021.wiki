@@ -2,9 +2,7 @@
 * Look at + Discuss midterm projects
 * Intro to JS
   * running p5.js sketches in the browser
-* Intro to EcmaScript (JavaScript)
-  * The DOM
-  * Getting DOM Elements + Event Listeners
+
 
 
 
