@@ -1,7 +1,7 @@
 #### Class 15 - Thursday March 25
 * Look at + Discuss midterm projects
 * Intro to JS
-  * running p5.js sketches in the browser
+  * running p5.js sketches in the browser w/ Charlie's p5 [code](https://github.com/IDMNYU/webDev_D_Spring2021/tree/main/week08/code)!
 
 
 
