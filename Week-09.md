@@ -5,6 +5,9 @@
   * Data Types
   * Getting DOM Elements + Event Listeners
 
+#### Assignment for Thursday
+* Read: [How to Apply CSS Styles to Page Elements Using JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de) 
+* Read: [w3 - what is the DOM?](https://www.w3.org/TR/DOM-Level-1/introduction.html)
 
 #### Class 17 - Thursday April 1
 * Exercise: Native (vanilla) JS Pair programming [THE BUTTON](https://vimeo.com/126720159)
