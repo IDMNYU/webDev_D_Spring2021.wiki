@@ -1,13 +1,14 @@
 #### Class 16 - Tuesday March 30
 * Discuss The Medium is the Message - Marshall McLuhan
 * Intro to EcmaScript (JavaScript)
-  * The DOM
-  * Data Types
-  * Getting DOM Elements + Event Listeners
+  * they style property object - on [MDN](https://developer.mozilla.org/en-US/docs/Web/API/ElementCSSInlineStyle/style)
+* Exercise: Native (vanilla) JS Pair programming [THE BUTTON](https://vimeo.com/126720159)
 
 #### Assignment for Thursday
+* Review: [starting w/ native js lecture notes](https://github.com/IDMNYU/webDev_D_Spring2021/blob/main/week08/week08.pdf)
 * Read: [How to Apply CSS Styles to Page Elements Using JS](https://medium.com/javascript-in-plain-english/how-to-apply-css-styles-to-page-elements-using-javascript-e6d4a22a40de) 
 * Read: [w3 - what is the DOM?](https://www.w3.org/TR/DOM-Level-1/introduction.html)
+* Work on your button code and come to class on Thursday prepared to continue working with your partner on your assignments
 
 #### Class 17 - Thursday April 1
 * Exercise: Native (vanilla) JS Pair programming [THE BUTTON](https://vimeo.com/126720159)
