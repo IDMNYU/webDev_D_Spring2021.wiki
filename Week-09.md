@@ -15,7 +15,7 @@
 * Pairs:
   * Kyle + Mitchell
   * Manav + Reily
-  * Joshua + Sophie [Button] - (https://joshuapro.github.io/week09/index.html)
+  * Joshua + Sophie - [Button](https://joshuapro.github.io/week09/index.html)
   * Jason + Landon
   * Charlie + Jeongin
   * Erin + Kimberly
