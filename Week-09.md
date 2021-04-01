@@ -14,7 +14,7 @@
 * Exercise: Native (vanilla) JS Pair programming [THE BUTTON](https://vimeo.com/126720159)
 * Pairs:
   * Kyle + Victor - [Blur](https://euler27182.github.io/blur.html) + [Button](https://kyllesu.github.io/week09/index.html)
-  * Manav + Riley
+  * Manav + Riley - [Disco Button](https://manavzp.github.io/buttonProject/buttonMain.html)
   * Joshua + Sophie - [Button](https://joshuapro.github.io/week09/index.html)
   * Jason + Landon - [Button](https://jerios630.github.io/week09/index.html)
   * Charlie + Jeongin - [The Button](https://jy3524.github.io/jy3524/Week9/)
