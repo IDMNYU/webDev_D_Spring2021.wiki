@@ -16,7 +16,7 @@
   * Kyle + Victor - [Blur](https://euler27182.github.io/blur.html) + [Button](https://kyllesu.github.io/week09/index.html)
   * Manav + Riley
   * Joshua + Sophie - [Button](https://joshuapro.github.io/week09/index.html)
-  * Jason + Landon
+  * Jason + Landon - [Button](https://jerios630.github.io/week09/index.html)
   * Charlie + Jeongin - [The Button](https://jy3524.github.io/jy3524/Week9/)
   * Erin + Kimberly -[Button](https://erinpak.github.io/week%209/index.html)
 #### Assignment for Tuesday (this due date might change - we'll see how this week goes):
