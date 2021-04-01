@@ -20,4 +20,4 @@
   * Charlie + Jeongin
   * Erin + Kimberly
 #### Assignment for Tuesday (this due date might change - we'll see how this week goes):
-Using ** only ** native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
+Using native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf)
