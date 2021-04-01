@@ -13,7 +13,7 @@
 #### Class 17 - Thursday April 1
 * Exercise: Native (vanilla) JS Pair programming [THE BUTTON](https://vimeo.com/126720159)
 * Pairs:
-  * Kyle + Victor [Blur](https://euler27182.github.io/blur.html)
+  * Kyle + Victor - [Blur](https://euler27182.github.io/blur.html) + [Button](https://kyllesu.github.io/week09/index.html)
   * Manav + Riley
   * Joshua + Sophie - [Button](https://joshuapro.github.io/week09/index.html)
   * Jason + Landon
