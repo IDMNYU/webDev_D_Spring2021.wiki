@@ -17,7 +17,7 @@
   * Manav + Riley
   * Joshua + Sophie - [Button](https://joshuapro.github.io/week09/index.html)
   * Jason + Landon
-  * Charlie + Jeongin
+  * Charlie + Jeongin - [The Button](https://jy3524.github.io/jy3524/Week9/)
   * Erin + Kimberly
 #### Assignment for Tuesday (this due date might change - we'll see how this week goes):
 Using native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - push to your class repo / website + post a link below.
