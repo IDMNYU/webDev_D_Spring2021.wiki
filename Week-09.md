@@ -14,7 +14,7 @@
 * Exercise: Native (vanilla) JS Pair programming [THE BUTTON](https://vimeo.com/126720159)
 * Pairs:
   * Kyle + Mitchell
-  * Manav + Reily
+  * Manav + Riley
   * Joshua + Sophie - [Button](https://joshuapro.github.io/week09/index.html)
   * Jason + Landon
   * Charlie + Jeongin
