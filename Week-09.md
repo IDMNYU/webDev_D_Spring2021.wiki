@@ -23,3 +23,5 @@
 Using native Javascript - create a web site in response to [The Medium is the Massage](http://oldobjectsnewideas.com/_reading/mcLuhan_TheMediumIsTheMassage.pdf) - push to your class repo / website + post a link below.
 ##### The Medium is the Massage response sites
   * Sophie's [Response](https://sophie-xinyu-zhang.github.io/week08/index.html) to The Medium is the Massage
+  * Joshua [Response](https://joshuapro.github.io/week10/index.html)
+
