@@ -26,4 +26,5 @@ Using native Javascript - create a web site in response to [The Medium is the Ma
   * Joshua - [Response](https://joshuapro.github.io/week10/index.html)
   * Jeongin's [Response](https://jy3524.github.io/jy3524/Week10/)
   * Kyle's [Response](https://kyllesu.github.io/week09response/)
+  * Erin's [Response](https://erinpak.github.io/week%2010/main.html)
  
