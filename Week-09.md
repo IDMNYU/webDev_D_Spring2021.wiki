@@ -30,5 +30,5 @@ Using native Javascript - create a web site in response to [The Medium is the Ma
   * Victor [Response](https://euler27182.github.io/response.html)
   * Jason's [Response](https://jerios630.github.io/week10/index.html)
   * Riley's [Response](https://rileygriem.github.io/Week-8/index.html)
-  * Ruby's [Responz](https://rjc552.github.io/MediumResponse/index.html)
+  * Ruby's [Response](https://rjc552.github.io/MediumResponse/index.html)
  
