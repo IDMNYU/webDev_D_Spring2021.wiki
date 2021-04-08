@@ -10,3 +10,12 @@
 * Intro to JQuery
 
 #### Assignment for Tuesday
+* Work on your pair programming project. Be prepared to show your one slide plan at the top of class on Monday. Come to class prepared to work with your partner. 
+* Pairs
+  * Erin + Landon
+  * Kimberly + Mitchell
+  * Joshua + Sophi
+  * Manav + Ruby
+  * Charlie + Kyle
+  * Jason + Riley
+  * Jeongin + Victor
