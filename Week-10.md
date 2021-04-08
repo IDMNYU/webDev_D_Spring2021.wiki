@@ -14,7 +14,7 @@
 * Pairs
   * Erin + Landon
   * Kimberly + Mitchell
-  * Joshua + Sophi
+  * Joshua + Sophie
   * Manav + Ruby
   * Charlie + Kyle
   * Jason + Riley
