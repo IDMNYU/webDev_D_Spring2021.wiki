@@ -14,7 +14,7 @@
 * Pairs
   * Erin + Landon
   * Kimberly + Mitchell
-  * Joshua + Sophie : [snake] (file:///Users/joshuayoung/Desktop/Spring%202021/DM2193/joshuapro.github.io/week10/index.html) [wireframe]
+  * Joshua + Sophie : [snake] (https://joshuapro.github.io/week10/index.html) [wireframe]
   * Manav + Ruby
   * Charlie + Kyle
   * Jason + Riley
