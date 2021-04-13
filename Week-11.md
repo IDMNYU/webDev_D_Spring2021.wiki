@@ -1,6 +1,9 @@
 #### Class 20 - Tuesday April 13
 * JQ Pair programming studio
 
+##### Assignment:
+Finish your project and post below before class on Thursday
+
 #### Class 21 - Thursday April 15
 * JQ Pair programming critique
 
