@@ -14,6 +14,7 @@ Finish your project and post below before class on Thursday
   * Manav + Ruby
   * Charlie + Kyle
   * Jason + Riley
-  * Jeongin + Victor
+  * Jeongin 
+  * Victor
 #### Assignment for Tuesday
 No HW -  🌴 Spring Break 🌴🤮
