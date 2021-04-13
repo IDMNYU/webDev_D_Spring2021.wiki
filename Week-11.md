@@ -7,8 +7,7 @@ Finish your project and post below before class on Thursday
 #### Class 21 - Thursday April 15
 * JQ Pair programming critique
 
-##### Programming projects
-* Pairs
+##### jQuery Programming projects
   * Erin + Landon
   * Kimberly + Mitchell
   * Joshua + Sophie
