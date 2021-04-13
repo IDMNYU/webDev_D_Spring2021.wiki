@@ -18,4 +18,5 @@
   * Manav + Ruby
   * Charlie + Kyle
   * Jason + Riley
-  * Jeongin + Victor
+  * Jeongin 
+  * Victor
