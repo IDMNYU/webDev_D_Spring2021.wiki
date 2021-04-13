@@ -7,5 +7,14 @@ Finish your project and post below before class on Thursday
 #### Class 21 - Thursday April 15
 * JQ Pair programming critique
 
+##### Programming projects
+* Pairs
+  * Erin + Landon
+  * Kimberly + Mitchell
+  * Joshua + Sophie
+  * Manav + Ruby
+  * Charlie + Kyle
+  * Jason + Riley
+  * Jeongin + Victor
 #### Assignment for Tuesday
 No HW -  🌴 Spring Break 🌴🤮
