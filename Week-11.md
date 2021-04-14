@@ -10,7 +10,7 @@ Finish your project and post below before class on Thursday
 ##### jQuery Programming projects
   * Erin + Landon
   * Kimberly + Mitchell
-  * Joshua + Sophie
+  * Joshua + Sophie [The Snake Game](https://sophie-xinyu-zhang.github.io/week10/index.html)
   * Manav + Ruby
   * Charlie + Kyle
   * Jason + Riley
