@@ -11,7 +11,7 @@ Finish your project and post below before class on Thursday
   * Erin + Landon
   * Kimberly + Mitchell
   * Joshua + Sophie [The Snake Game](https://sophie-xinyu-zhang.github.io/week10/index.html)
-  * Manav + Ruby
+  * Manav + Ruby[Scary Room Game](https://rjc552.github.io/jQuery/Game.html)
   * Charlie + Kyle
   * Jason + Riley
   * Jeongin [Memory Game](https://jy3524.github.io/jy3524/Week11/) 
