@@ -12,7 +12,7 @@ Finish your project and post below before class on Thursday
   * Kimberly + Mitchell [Gift](https://kimbosaurus1.github.io/Week10/)
   * Joshua + Sophie [The Snake Game](https://sophie-xinyu-zhang.github.io/week10/index.html)
   * Manav + Ruby [Scary Room Game](https://rjc552.github.io/jQuery/Game.html)
-  * Charlie + Kyle
+  * Charlie + Kyle [TV VideoPlayer](https://kyllesu.github.io/week10/)
   * Jason + Riley [Create Your Own Jersey](https://rileygriem.github.io/Week-11/week11-copy/index.html)
   * Jeongin [Memory Game](https://jy3524.github.io/jy3524/Week11/) 
   * Victor [Pong|2 Players](https://euler27182.github.io/index4.html)
