@@ -13,7 +13,7 @@ Finish your project and post below before class on Thursday
   * Joshua + Sophie [The Snake Game](https://sophie-xinyu-zhang.github.io/week10/index.html)
   * Manav + Ruby [Scary Room Game](https://rjc552.github.io/jQuery/Game.html)
   * Charlie + Kyle
-  * Jason + Riley
+  * Jason + Riley [Create Your Own Jersey](https://rileygriem.github.io/Week-11/week11-copy/index.html)
   * Jeongin [Memory Game](https://jy3524.github.io/jy3524/Week11/) 
   * Victor [Pong|2 Players](https://euler27182.github.io/index4.html)
 #### Assignment for Tuesday
