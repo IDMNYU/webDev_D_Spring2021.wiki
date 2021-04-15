@@ -14,6 +14,7 @@ Finish your project and post below before class on Thursday
   * Manav + Ruby
   * Charlie + Kyle
   * Jason + Riley
-  * Jeongin + Victor [Pong|2 Players](https://euler27182.github.io/index4.html)
+  * Jeongin [Memory Game](https://jy3524.github.io/jy3524/Week11/) 
+  * Victor [Pong|2 Players](https://euler27182.github.io/index4.html)
 #### Assignment for Tuesday
 No HW -  🌴 Spring Break 🌴🤮
