@@ -8,7 +8,7 @@ Finish your project and post below before class on Thursday
 * JQ Pair programming critique
 
 ##### jQuery Programming projects
-  * Erin + Landon
+  * Erin + Landon [Egg Game](https://erinpak.github.io/week%2011/main.html)
   * Kimberly + Mitchell
   * Joshua + Sophie [The Snake Game](https://sophie-xinyu-zhang.github.io/week10/index.html)
   * Manav + Ruby [Scary Room Game](https://rjc552.github.io/jQuery/Game.html)
