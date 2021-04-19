@@ -36,3 +36,4 @@ Work must be posted on this page by 8pm Monday evening. Use our Discord server t
 * Riley Griem - [Week 3 site](https://rileygriem.github.io/Week-3/index-main.html)
 * Victor Sanz - [Site](https://euler27182.github.io/)
 * Benjamin Evelson - [Week 3 Site](https://benjyeve.github.io/week3/week3.html)
+* Sam Sengupta - [week03](https://sam-sengupta.github.io/week03/week03.html)
