@@ -9,4 +9,7 @@
 * final project idea discussion
 
 ##### Assignment for Tuesday:
-Create and code a website to act as a slide deck to present your final project. 
+Create and code a website to act as a slide deck to present your final project. Post a link to your slide deck site by your name below:
+
+##### Final Project Proposals
+* 
