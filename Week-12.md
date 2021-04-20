@@ -4,5 +4,6 @@
 
 ##### Assignment:
 * Come to next class prepared to discuss your final project idea to the class. Think of questions for your classmates. Are they technical? "I want to do this - do you guys have ideas?" Or are they conceptual? "Why am I making this game?" About design?
+
 #### Class 23 - Thursday April 22
-* final project presentations
+* final project idea discussion
