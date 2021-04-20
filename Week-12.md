@@ -1,5 +1,5 @@
 #### Class 22 - Tuesday April 20
-* Intro to final
+* [Intro to final](https://github.com/IDMNYU/webDev_D_Spring2021/blob/main/week12/final.pdf)
 * More JS libraries
 
 ##### Assignment 4 Thursday:
