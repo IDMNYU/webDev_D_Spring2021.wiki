@@ -12,4 +12,4 @@
 Create and code a website to act as a slide deck to present your final project. Post a link to your slide deck site by your name below:
 
 ##### Final Project Proposals
-* Sam's Proposal - [slides](https://sam-sengupta.github.io/week12/week12.html)
+* Sam's proposal - [presentation](https://sam-sengupta.github.io/week12/week12.html)
