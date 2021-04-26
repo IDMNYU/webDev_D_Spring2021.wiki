@@ -16,4 +16,5 @@ Create and code a website to act as a slide deck to present your final project. 
 * Joshua's proposal - [presentation](https://joshuapro.github.io/final_pres/index.html)
 * Sophie's [presentation](https://peaceful-goodall-3ef783.netlify.app/)
 * Jeongin's [Final Proposal](https://jy3524.github.io/jy3524/Week12/)
+* Kyle's proposal - [presentation](https://kyllesu.github.io/week12/)
 
