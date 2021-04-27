@@ -20,5 +20,5 @@ Create and code a website to act as a slide deck to present your final project. 
 * Erin's proposal - [presentation](https://erinpak.github.io/week%2012/index.html)
 * Victor - [presentation](https://euler27182.github.io/VictorSanz.html)
 * Manav - [slides](https://manavzp.github.io/slideDeckFinal/slides.html)
-* Ruby - [Final Idea](rjc552.github.io/FinalSlides/slides.html)
+* Ruby - [final idea](https://rjc552.github.io/FinalSlides/slides.html)
 
