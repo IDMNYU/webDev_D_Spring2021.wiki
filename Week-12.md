@@ -19,4 +19,5 @@ Create and code a website to act as a slide deck to present your final project. 
 * Kyle's proposal - [presentation](https://kyllesu.github.io/week12/)
 * Erin's proposal - [presentation](https://erinpak.github.io/week%2012/index.html)
 * Victor - [presentation](https://euler27182.github.io/VictorSanz.html)
+* Manav - [slides](https://manavzp.github.io/slideDeckFinal/slides.html)
 
