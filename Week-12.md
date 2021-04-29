@@ -22,5 +22,5 @@ Create and code a website to act as a slide deck to present your final project. 
 * Manav - [slides](https://manavzp.github.io/slideDeckFinal/slides.html)
 * Ruby - [final idea](https://rjc552.github.io/FinalSlides/slides.html)
 * Jason - [Final Proposal](https://jerios630.github.io/week12/index.html)
-* Mitchell - [Prototype Final/Presentation] (https://mlg583.github.io/final/final.html)
+* Mitchell - [Final Presentation] (https://mlg583.github.io/final/final.html)
 
