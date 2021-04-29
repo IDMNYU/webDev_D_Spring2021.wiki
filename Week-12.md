@@ -25,4 +25,5 @@ Create and code a website to act as a slide deck to present your final project. 
 * Mitchell- [Final Proposal](https://mlg583.github.io/final/final.html)
 * Charlie [link](https://leg-bone.github.io/presi.html)
 * Riley - [presentation](https://rileygriem.github.io/Week-12/index.html)
+* Kimberly - [Slideshow](https://kimbosaurus1.github.io/Week12/)
 
