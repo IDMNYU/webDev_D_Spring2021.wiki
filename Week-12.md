@@ -23,5 +23,5 @@ Create and code a website to act as a slide deck to present your final project. 
 * Ruby - [final idea](https://rjc552.github.io/FinalSlides/slides.html)
 * Jason - [Final Proposal](https://jerios630.github.io/week12/index.html)
 * Mitchell- [Final Proposal](https://mlg583.github.io/final/final.html)
-* Charlie [link] (https://leg-bone.github.io/presi.html)
+* Charlie [link](https://leg-bone.github.io/presi.html)
 
